@@ -1,4 +1,3 @@
-[README (2).md](https://github.com/user-attachments/files/31303666/README.2.md)
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:2563EB,100:7C3AED&height=190&section=header&text=Gonza&fontSize=64&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Gonza"/>
