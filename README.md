@@ -110,20 +110,6 @@ If you have a project related to my listed technologies, feel free to contact me
 
 <div align="center">
 
-# 📊 GitHub
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
-
-<br>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&theme=transparent" alt="GitHub streak"/>
-
-</div>
-
----
-
-<div align="center">
-
 # 🐍
 
 <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
