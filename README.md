@@ -1,214 +1,140 @@
-# 👋 Hi, I'm Gonza
+[README (2).md](https://github.com/user-attachments/files/31303666/README.2.md)
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Gonza&fontSize=60&fontAlignY=35&animation=fadeIn" alt="Gonza banner"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:2563EB,100:7C3AED&height=190&section=header&text=Gonza&fontSize=64&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn" width="100%" alt="Gonza"/>
 
-<p align="center">
-  <strong>Systems • Linux • Networking • Development • Technology</strong>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=650&lines=Systems+Professional;Learning+Networking+%26+Programming;Linux+%7C+Development+%7C+Technology" alt="Typing animation"/>
 
-<p align="center">
-  <a href="https://github.com/"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://discord.com/users/903288493659258971"><img src="https://img.shields.io/badge/Discord-Contact%20me-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
-</p>
+<br>
 
----
+<a href="https://discord.com/users/903288493659258971">
+<img src="https://img.shields.io/badge/Discord-Contact%20Gonza-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+</a>
 
-## 🧑‍💻 About Me
-
-I'm **Gonza**, a professional in systems, currently learning more about **networking and programming**.
-
-I'm currently learning and improving my knowledge in:
-
-- 🌐 **Networking**
-- 💻 **Programming**
+</div>
 
 ---
 
-# 🧰 My Tech Stack
+<div align="center">
 
-## 🤖 AI & AI-Assisted Development
+## 👨‍💻 About Me
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=claude" height="48" alt="Claude"/>
-  <img src="https://skillicons.dev/icons?i=githubcopilot" height="48" alt="Claude Code"/>
-  <img src="https://skillicons.dev/icons?i=vercel" height="48" alt="v0"/>
-</p>
+I'm **Gonza**, a professional in **systems**, currently learning and improving my knowledge in **networking and programming**.
 
-**Tools:** Claude · Claude Code · v0 · Bolt · Lovable
+</div>
 
 ---
 
-## 💻 Programming Languages & Web
+<div align="center">
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python" height="48" alt="HTML5 CSS JavaScript Python"/>
-</p>
+# 🧰 Tech Stack
 
-| Technology | Main use |
-|---|---|
-| **HTML5** | Semantic web structure |
-| **CSS** | Styling, layouts and responsive interfaces |
-| **JavaScript** | Web functionality and interactivity |
-| **Python** | Programming, automation and experimentation |
+### 🤖 AI
 
----
+<img src="https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
+<img src="https://img.shields.io/badge/Claude_Code-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code"/>
+<img src="https://img.shields.io/badge/Bolt-000000?style=for-the-badge&logo=bolt&logoColor=white" alt="Bolt"/>
+<img src="https://img.shields.io/badge/Lovable-FF5C8A?style=for-the-badge&logoColor=white" alt="Lovable"/>
+<img src="https://img.shields.io/badge/v0-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="v0"/>
 
-## 🛠️ Development & Productivity
+<br><br>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,github,git" height="48" alt="VS Code GitHub Git"/>
-</p>
+### 💻 Languages
 
-**Tools & platforms:**
+<img src="https://skillicons.dev/icons?i=html,css,js,python&theme=dark&perline=4" alt="HTML5 CSS JavaScript Python"/>
 
-- Visual Studio Code
-- GitHub
-- GitHub Pages
-- Bolt
-- Lovable
-- Claude
-- Claude Code
-- v0
+<br><br>
 
----
+### 🛠️ Programs & Development
 
-## 🐧 Linux Distributions
+<img src="https://skillicons.dev/icons?i=vscode,github,git&theme=dark&perline=3" alt="VS Code GitHub Git"/>
+<img src="https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages"/>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=debian,ubuntu,arch,mint,fedora" height="48" alt="Debian Ubuntu Arch Linux Mint Fedora"/>
-</p>
+<br><br>
 
-I work with and explore multiple Linux distributions, including:
+### 🐧 Linux Distributions
 
-- **Debian**
-- **Ubuntu**
-- **Arch Linux**
-- **Linux Mint**
-- **Fedora**
+<img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,arch,mint,fedora&theme=dark&perline=6" alt="Linux Debian Ubuntu Arch Linux Mint Fedora"/>
 
-My interest in Linux goes beyond simply using it — I enjoy understanding system configuration, package management, desktop environments, customization and the differences between distributions.
+<br><br>
 
----
+### 🖥️ Desktop Environments & Window Managers
 
-## 🖥️ Desktop Environments & Window Managers
+<img src="https://img.shields.io/badge/GNOME-4A86CF?style=for-the-badge&logo=gnome&logoColor=white" alt="GNOME"/>
+<img src="https://img.shields.io/badge/KDE_Plasma-1D99F3?style=for-the-badge&logo=kde&logoColor=white" alt="KDE Plasma"/>
+<img src="https://img.shields.io/badge/XFCE-2284F2?style=for-the-badge&logo=xfce&logoColor=white" alt="XFCE"/>
+<img src="https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white" alt="Unity"/>
+<img src="https://img.shields.io/badge/MATE-84A94B?style=for-the-badge&logo=mate&logoColor=white" alt="MATE"/>
+<img src="https://img.shields.io/badge/Sway-68751C?style=for-the-badge&logoColor=white" alt="Sway"/>
+<img src="https://img.shields.io/badge/Qtile-111111?style=for-the-badge&logoColor=white" alt="Qtile"/>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=gnome,kde,xfce" height="48" alt="GNOME KDE XFCE"/>
-</p>
+<br><br>
 
-### Desktop environments
+### 📱 Operating Systems
 
-- GNOME
-- KDE Plasma
-- XFCE
-- MATE
-- Unity
+<img src="https://skillicons.dev/icons?i=android,apple,linux&theme=dark&perline=3" alt="Android Apple Linux"/>
+<img src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS"/>
 
-### Window managers / tiling environments
+<br><br>
 
-- Sway
-- Qtile
+### 📲 Mobile Brands & Software
+
+<img src="https://img.shields.io/badge/Xiaomi-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" alt="Xiaomi"/>
+<img src="https://img.shields.io/badge/Redmi-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" alt="Redmi"/>
+<img src="https://img.shields.io/badge/POCO-000000?style=for-the-badge&logo=xiaomi&logoColor=white" alt="POCO"/>
+<img src="https://img.shields.io/badge/iPhone-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iPhone"/>
+<img src="https://img.shields.io/badge/HyperOS-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" alt="HyperOS"/>
+<img src="https://img.shields.io/badge/MIUI-FF6900?style=for-the-badge&logo=xiaomi&logoColor=white" alt="MIUI"/>
+<img src="https://img.shields.io/badge/One_UI-1428A0?style=for-the-badge&logo=samsung&logoColor=white" alt="One UI"/>
+
+</div>
 
 ---
 
-## 📱 Operating Systems & Mobile Platforms
+<div align="center">
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=android,apple,linux" height="48" alt="Android Apple Linux"/>
-</p>
-
-- **Linux**
-- **Android**
-- **iOS**
-
-I'm particularly interested in the differences between desktop and mobile operating systems, their ecosystems, customization options and the underlying technologies that make them work.
-
----
-
-## 📱 Mobile Technologies & Interfaces
-
-### Xiaomi ecosystem
-
-- Xiaomi
-- Redmi
-- POCO
-- HyperOS
-- MIUI
-
-### Apple ecosystem
-
-- iPhone
-- iOS
-
-### Other mobile platforms
-
-- Android
-- One UI
-
----
-
-## 🏷️ Brands & Ecosystems
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=xiaomi,apple,samsung" height="48" alt="Xiaomi Apple Samsung"/>
-</p>
-
-**Brands / ecosystems I work with or follow:**
-
-`Xiaomi` · `Redmi` · `POCO` · `Apple` · `Samsung`
-
-**Software ecosystems:**
-
-`HyperOS` · `MIUI` · `One UI` · `Android` · `iOS`
-
----
-
-# 💼 Commissions & Freelance Work
-
-## Available for commissions
+# 💼 Commissions
 
 I'm available for **commissions related to the technologies and knowledge included in my stack**.
 
-If you have a project related to my listed technologies, feel free to contact me on Discord to discuss it.
+If you have a project related to my listed technologies, feel free to contact me on Discord.
 
-> 📩 If you have an idea or a project that matches my stack, feel free to contact me on Discord.
+<br>
 
-<p align="center">
-  <a href="https://discord.com/users/903288493659258971">
-    <img src="https://img.shields.io/badge/💬%20Message%20me%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Message me on Discord"/>
-  </a>
-</p>
+<a href="https://discord.com/users/903288493659258971">
+<img src="https://img.shields.io/badge/💬_Message_me_on_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Message Gonza on Discord"/>
+</a>
 
----
-
-# 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="Gonza's GitHub stats"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=transparent&hide_border=true" alt="GitHub contribution streak"/>
-</p>
+</div>
 
 ---
 
-# 🐍 Contribution Snake
+<div align="center">
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.gif" alt="A snake eating GitHub contribution squares"/>
-</p>
+# 📊 GitHub
 
-The snake represents the contribution graph — continuously moving through the green contribution squares.
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="GitHub statistics"/>
+
+<br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&theme=transparent" alt="GitHub streak"/>
+
+</div>
 
 ---
 
-<p align="center">
-  <i>Thanks for visiting my profile!</i>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer"/>
-</p>
+# 🐍
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:2563EB,100:7C3AED&height=110&section=footer" width="100%" alt="Footer"/>
+
+</div>
